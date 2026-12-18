@@ -6,7 +6,6 @@ int main(){
     double sum = 1 ;
     for (int i = x ; i >=1 ; i--){
         sum += log10(i);
-
     }
 
 
